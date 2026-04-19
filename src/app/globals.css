@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0a0a0f;
+  --color-foreground: #e2e8f0;
+  
+  --color-surface: #12121a;
+  --color-card: #1a1a2e;
+  
+  --color-primary: #6366f1;
+  --color-primary-hover: #4f46e5;
+  
+  --color-success: #10b981;
+  --color-danger: #f43f5e;
+  
+  --color-muted: #64748b;
+  --color-border: #334155;
+}
+
+@layer base {
+  :root {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    color-scheme: dark;
+  }
+}
